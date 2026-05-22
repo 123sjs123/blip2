@@ -1,0 +1,25 @@
+{
+  "cli_version": "0.6.2",
+  "checkpoint_id": "e52b4c036390",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "code/losses.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/e5/2b4c036390/0/metadata.json",
+      "transcript": "/e5/2b4c036390/0/full.jsonl",
+      "content_hash": "/e5/2b4c036390/0/content_hash.txt",
+      "prompt": "/e5/2b4c036390/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 352588,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 8809600,
+    "output_tokens": 56493,
+    "api_call_count": 116
+  }
+}
