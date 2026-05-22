@@ -1,0 +1,190 @@
+{
+  "cli_version": "0.6.2",
+  "checkpoint_id": "de5073005803",
+  "session_id": "61ceb2c1-c7e2-4ac2-b189-7d269c23020b",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-22T08:42:42.6936589Z",
+  "branch": "main",
+  "checkpoints_count": 15,
+  "files_touched": [],
+  "agent": "Claude Code",
+  "model": "",
+  "turn_id": "ee0249fe29e9",
+  "token_usage": {
+    "input_tokens": 351662,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 8022528,
+    "output_tokens": 55278,
+    "api_call_count": 110
+  },
+  "session_metrics": {
+    "turn_count": 15
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 1227,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".claude/agents/entire-search.md": 25,
+        ".claude/settings.json": 84,
+        ".claude/settings.local.json": 7,
+        "code/dataset.py": 110,
+        "data/captions.txt": 1001
+      }
+    },
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1233,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1233,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 4,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1292,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 5,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1297,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 6,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1297,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 7,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1481,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 8,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1668,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 9,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 1668,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 10,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2197,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 11,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2197,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 12,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2358,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 13,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2358,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 14,
+      "user_lines_added": 258,
+      "user_lines_removed": 118,
+      "agent_lines_added": 2363,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4,
+        "report/report_template.md": 254
+      },
+      "user_removed_per_file": {
+        "report/report_template.md": 118
+      }
+    },
+    {
+      "checkpoint_number": 15,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2617,
+      "agent_lines_removed": 118,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    },
+    {
+      "checkpoint_number": 16,
+      "user_lines_added": 4,
+      "user_lines_removed": 0,
+      "agent_lines_added": 2620,
+      "agent_lines_removed": 118,
+      "user_added_per_file": {
+        ".vscode/settings.json": 4
+      }
+    }
+  ]
+}
