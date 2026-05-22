@@ -1,0 +1,37 @@
+{
+  "cli_version": "0.6.2",
+  "checkpoint_id": "a9f06a12cc89",
+  "session_id": "61ceb2c1-c7e2-4ac2-b189-7d269c23020b",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-22T08:43:02.9802801Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "code/dataset.py"
+  ],
+  "agent": "Claude Code",
+  "model": "",
+  "turn_id": "ee0249fe29e9",
+  "token_usage": {
+    "input_tokens": 351956,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 8283904,
+    "output_tokens": 55634,
+    "api_call_count": 112
+  },
+  "session_metrics": {
+    "turn_count": 15
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-05-22T08:43:02.9436926Z",
+    "agent_lines": 113,
+    "agent_removed": 0,
+    "human_added": 0,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 113,
+    "total_lines_changed": 113,
+    "agent_percentage": 100,
+    "metric_version": 2
+  }
+}
