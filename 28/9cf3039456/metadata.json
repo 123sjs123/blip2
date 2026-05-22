@@ -1,0 +1,25 @@
+{
+  "cli_version": "0.6.2",
+  "checkpoint_id": "289cf3039456",
+  "strategy": "manual-commit",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "code/vision_encoder.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/28/9cf3039456/0/metadata.json",
+      "transcript": "/28/9cf3039456/0/full.jsonl",
+      "content_hash": "/28/9cf3039456/0/content_hash.txt",
+      "prompt": "/28/9cf3039456/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 352178,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 8546304,
+    "output_tokens": 56006,
+    "api_call_count": 114
+  }
+}
