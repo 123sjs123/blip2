@@ -1,1 +1,22 @@
-.omc/
+# Data files (not tracked)
+data/
+Images_200/
+
+# Model checkpoints
+checkpoints/
+*.pt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Claude / Entire config
+.claude/
+.entire/
+
+# Images in report
+report/*.jpg
+report/*.png
