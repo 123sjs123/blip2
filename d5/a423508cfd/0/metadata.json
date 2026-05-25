@@ -1,0 +1,73 @@
+{
+  "cli_version": "0.6.2",
+  "checkpoint_id": "d5a423508cfd",
+  "session_id": "61ceb2c1-c7e2-4ac2-b189-7d269c23020b",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-25T17:14:19.7191005Z",
+  "branch": "main",
+  "checkpoints_count": 4,
+  "files_touched": [
+    "report/report_template.md"
+  ],
+  "agent": "Claude Code",
+  "model": "",
+  "turn_id": "385aa6b421f6",
+  "token_usage": {
+    "input_tokens": 487034,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 10007168,
+    "output_tokens": 58890,
+    "api_call_count": 126
+  },
+  "session_metrics": {
+    "turn_count": 18
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-05-25T17:14:19.6935487Z",
+    "agent_lines": 0,
+    "agent_removed": 39,
+    "human_added": 12,
+    "human_modified": 271,
+    "human_removed": 0,
+    "total_committed": 267,
+    "total_lines_changed": 322,
+    "agent_percentage": 12.111801242236025,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 257,
+      "agent_lines_removed": 118
+    },
+    {
+      "checkpoint_number": 4,
+      "user_lines_added": 14,
+      "user_lines_removed": 2,
+      "agent_lines_added": 257,
+      "agent_lines_removed": 118,
+      "user_added_per_file": {
+        "report/report_template.md": 14
+      },
+      "user_removed_per_file": {
+        "report/report_template.md": 2
+      }
+    },
+    {
+      "checkpoint_number": 5,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 269,
+      "agent_lines_removed": 118
+    }
+  ]
+}
